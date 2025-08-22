@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Ice Cream</title>
+    <style>
+        body {
+            background-color: #f0f8ff;
+            font-family: 'Arial', sans-serif;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: fit-content;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color:blueviolet;
+            font-family: 'Arial', sans-serif;
+            font-size: 2.5em;
+        }
+        h2 {
+            text-align: center;
+            border: 1px solid blueviolet;
+            padding: 10px;
+            border-radius: 4px;
+
+
+        }
+        img {
+        display: block;
+        border-radius: 5px ;
+        max-width: 100%;
+        height: auto;
+        margin: 20px auto;
+        width: 300px;
+
+
+        }
+
+        .details {
+            height: 30px;
+        }
+
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+        a {
+            text-decoration: none ;
+            color: blueviolet;
+            display: block;
+        }
+        a:hover{
+            text-decoration: underline;
+        }
+
+        button {
+            display: block;
+            margin: auto;
+            padding: 10px 20px;
+            background-color: blueviolet;
+            color: white;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+            box-shadow: 2px 2px 5px rgba(0, 0, 5, 0.8);
+            transition: 200ms;
+            margin-top: 20px;
+        }
+        button:hover {
+            opacity: 0.8;
+        }
+        .profile {
+            text-align: center;
+            font-size: 0.8em;
+            color: #666;
+            margin-top: 20px;
+        }
+
+    
+
+    </style>
+    
+</head>
+<body>
+    <div class="container">
+        <h1>I love Ice Cream</h1>
+    <h2>Especially Vanilla Ice Cream</h2>
+    <img src="https://www.wikihow.com/images/7/7c/Make-Simple-Ice-Cream-Step-21.jpg" alt="Ice Cream">
+    <p class="details">Ice cream is a delicious treat that comes in many flavors. Vanilla is a classic favorite, but there are so
+         many other flavors to explore!</p>
+    <ul>
+        <li>Chocolate</li>
+        <li>Strawberry</li>
+        <li>Mint Chocolate Chip</li>
+        <li>Cookies and Cream</li>
+        <li>Rocky Road</li>
+        <li>Neapolitan</li>
+
+    </ul>
+
+        <a href="https://en.wikipedia.org/wiki/Ice_cream" target="_blank">Learn more  on wikipedia</a>
+        <button>Buy Ice Cream</button>
+
+        <p class="profile">designed by Benita Nnabuife</p>
+    </div>
+    <script>
+        function buyIceCream() {
+            let name = prompt("Please enter your name:");
+            let flavor = prompt("What flavor of ice cream would you like to buy?");
+            let email = prompt("Please enter your email address:");
+            // Simulate a purchase process
+            if (!name || !flavor) {
+                alert("Please provide both your name and a flavor.");
+            } else {
+                alert(`Thank you, ${name}! You have successfully purchased the ${flavor} ice cream. A confirmation email will be sent to ${email}.`);
+            }
+                return;
+            }
+            
+            
+            
+           
+        
+        
+        
+        document.querySelector("button").addEventListener("click", buyIceCream);
+        // Add event listener to the button
+
+    </script>
+</body>
+</html>
